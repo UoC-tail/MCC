@@ -1,0 +1,17 @@
+# certificates and figures
+numpy==1.24.4
+scipy==1.12.0
+cvxpy==1.6.0
+clarabel==0.9.0
+tqdm
+matplotlib==3.8.2
+tueplots==0.2.1
+# optional: faster conic solver (needs a licence)
+# mosek==10.2.11
+
+# sampling/ only
+# torch==2.5.1
+# torchvision==0.20.1
+# transformers==4.52.4
+# pandas
+# pillow

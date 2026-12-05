@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+/samples/
+/models/
+/data/
+/figures/
+*.parts/
